@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; background: #F2F1ED; }
+    body { -webkit-font-smoothing: antialiased; }
+    @keyframes vs-fadein { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  </style>
+</helmet>
+
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#F2F1ED"></rect><rect x="30" y="30" width="40" height="40" fill="none" stroke="#0A0A0A" stroke-width="3"></rect><circle cx="50" cy="50" r="6" fill="#0A0A0A"></circle></svg></template>
+
+<div style="background:#F2F1ED; color:#0A0A0A; font-family:'Instrument Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; line-height:1.5; overflow-x:hidden; overflow-wrap:break-word">
+
+  <!-- progress hairline -->
+  <div style="position:fixed; top:0; left:0; right:0; height:2px; z-index:60; background:transparent">
+    <div ref="{{ progressRef }}" style="height:100%; width:0%; background:#0A0A0A"></div>
+  </div>
+
+  <!-- ===== COVER / POSTER ===== -->
+  <section data-screen-label="Cover" style="min-height:96vh; display:flex; flex-direction:column; justify-content:space-between; padding:28px 28px 0">
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:32px; font-size:12px; line-height:1.55; max-width:1400px">
+      <div data-reveal="">
+        <div style="font-weight:600">Voidspace</div>
+        <div style="margin-top:14px; display:flex; gap:10px"><span style="font-weight:600">A.</span><span>Galeazze, North Arsenal<br>Venice, Italy</span></div>
+        <div style="margin-top:10px; display:flex; gap:10px"><span style="font-weight:600">Y.</span><span>2023–2024</span></div>
+      </div>
+      <div data-reveal="">
+        Voidspace is a degree project in interior design investigating deep boredom as a generative design tool — spaces that suspend time on purpose, against a culture of perpetual acceleration and digital overstimulation.
+      </div>
+      <div data-reveal="">
+        The intervention is subtractive. Drawing on the Japanese notion of Ma — the void as an active, charged interval — it turns a decommissioned shipyard into a device for contemplation.
+      </div>
+      <div data-reveal="">
+        <div style="font-weight:600">Thesis project</div>
+        <div style="margin-top:14px">Università Iuav di Venezia<br>Product, Visual Communication<br>and Interior Design<br>A.Y. 2023/2024</div>
+        <div style="margin-top:10px">Alessandro Faccin</div>
+      </div>
+    </div>
+    <h1 data-reveal="" style="margin:0; padding:60px 0 40px; font-size:clamp(56px,10.5vw,168px); line-height:0.94; letter-spacing:-0.035em; font-weight:600; display:flex; flex-wrap:wrap; justify-content:space-between; gap:0 40px; max-width:1600px">
+      <span>Void</span><span>space:</span><span>architecture</span><span>of&nbsp;pause</span>
+    </h1>
+  </section>
+
+  <figure style="margin:0; padding:0 28px 28px">
+    <img src="assets/hero-galeazze.jpg" alt="The Galeazze, Venetian Arsenal" style="display:block; width:100%; height:min(80vh,760px); object-fit:cover; filter:grayscale(1)">
+    <figcaption style="display:flex; justify-content:space-between; gap:16px; padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase">
+      <span>[ The Galeazze, North Arsenal — site survey ]</span>
+      <span>Alessandro Faccin, 2024</span>
+    </figcaption>
+  </figure>
+
+  <!-- ===== 01 ABSTRACT ===== -->
+  <section data-screen-label="01 Abstract" style="padding:clamp(80px,14vh,160px) 28px">
+    <div style="max-width:1400px; margin:0 auto">
+      <div data-reveal="" style="font-size:11px; letter-spacing:0.04em; text-transform:uppercase; margin-bottom:36px">[ 01 — Abstract ]</div>
+      <h2 data-reveal="" style="margin:0; font-size:clamp(38px,6.4vw,104px); line-height:1.0; letter-spacing:-0.03em; font-weight:600; text-transform:uppercase; max-width:1200px">Boredom has become a design material</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:40px; margin-top:64px; max-width:1100px">
+        <p data-reveal="" style="margin:0; font-size:15px; line-height:1.7">In an age of perpetual acceleration and digital overstimulation, contemporary society shows a growing need for spaces of sensory decompression. This research treats deep boredom — what Heidegger called the condition for authentic thought — not as a failure state but as a generative tool for design.</p>
+        <p data-reveal="" style="margin:0; font-size:15px; line-height:1.7">The project works by subtraction. Inspired by the Japanese concept of Ma, the void becomes a design element that amplifies light, water and weather, while the spatial sequence is composed to slow movement down through rhythmic thresholds and openings. Materials that keep changing — oxidising larch, recycled stone rubble — let matter itself testify to the passing of time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 02 LEFTOVERS ===== -->
+  <section data-screen-label="02 Leftovers" style="padding:0 28px clamp(80px,14vh,160px)">
+    <div style="max-width:1400px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:56px; align-items:start">
+      <div>
+        <div data-reveal="" style="font-size:11px; letter-spacing:0.04em; text-transform:uppercase; margin-bottom:36px">[ 02 — Theory ]</div>
+        <h2 data-reveal="" style="margin:0; font-size:clamp(34px,4.6vw,72px); line-height:1.0; letter-spacing:-0.03em; font-weight:600; text-transform:uppercase">Urban<br>leftovers,<br>suspended<br>time</h2>
+        <p data-reveal="" style="font-size:15px; line-height:1.7; margin:40px 0 0; max-width:52ch">Architectural leftovers are spaces that have lost their original function without finding a new one: neither historic ruins nor working buildings, but interruptions in the urban fabric — too recent to be heritage, too unattractive for the market.</p>
+        <p data-reveal="" style="font-size:15px; line-height:1.7; margin:18px 0 0; max-width:52ch">In the accelerated society described by Byung-Chul Han, these places resist the flow of productivity and consumption. They become, paradoxically, decompression chambers: enclaves where time runs slower than in the city around them, and where pause and waiting can generate new meaning.</p>
+      </div>
+      <figure data-reveal="" style="margin:0; position:sticky; top:48px">
+        <img src="assets/avanzi.jpg" alt="Abandoned concrete interior" style="display:block; width:100%; filter:grayscale(1)">
+        <figcaption style="display:flex; justify-content:space-between; gap:16px; padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase">
+          <span>[ The leftover: a suspended present ]</span>
+          <span>Ph. Thomas Simon</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 03 MA ===== -->
+  <section data-screen-label="03 Ma" style="background:#0A0A0A; color:#F2F1ED; padding:clamp(80px,14vh,160px) 28px">
+    <div style="max-width:1400px; margin:0 auto">
+      <div data-reveal="" style="font-size:11px; letter-spacing:0.04em; text-transform:uppercase; margin-bottom:36px; opacity:0.7">[ 03 — Philosophy ]</div>
+      <h2 data-reveal="" style="margin:0; font-size:clamp(38px,6.4vw,104px); line-height:1.0; letter-spacing:-0.03em; font-weight:600; text-transform:uppercase; max-width:1200px">Ma — the void is not empty</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:56px; margin-top:64px; align-items:start">
+        <figure data-reveal="" style="margin:0">
+          <img src="assets/ryoanji.jpg" alt="Dry garden of Ryōan-ji temple, Kyoto" style="display:block; width:100%; filter:grayscale(1)">
+          <figcaption style="display:flex; justify-content:space-between; gap:16px; padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase; opacity:0.8">
+            <span>[ Ryōan-ji dry garden, Kyoto ]</span>
+          </figcaption>
+        </figure>
+        <div>
+          <p data-reveal="" style="font-size:15px; line-height:1.7; margin:0; max-width:52ch">In Japanese thought, Ma exceeds the notion of physical emptiness: it is a space-time charged with potential. It lives in the tokonoma of the traditional house, in the pauses of speech, in the ritualised silences of the Tokyo subway — the interval is not dead time but a moment pregnant with meaning.</p>
+          <p data-reveal="" style="font-size:15px; line-height:1.7; margin:18px 0 0; max-width:52ch">Against the “burnout society” — where the imperative of performance has eroded every contemplative space — Ma offers the tools to rethink architecture: void, silence and boredom as building materials, on a par with stone and light.</p>
+          <p data-reveal="" style="font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.02em; font-weight:600; margin:48px 0 0; text-transform:uppercase">Not absence as privation, but a space pregnant with possibility.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 04 SITE ===== -->
+  <section data-screen-label="04 Site" style="padding:clamp(80px,14vh,160px) 28px">
+    <div style="max-width:1400px; margin:0 auto">
+      <div data-reveal="" style="font-size:11px; letter-spacing:0.04em; text-transform:uppercase; margin-bottom:36px">[ 04 — Site ]</div>
+      <h2 data-reveal="" style="margin:0; font-size:clamp(34px,5.4vw,88px); line-height:1.0; letter-spacing:-0.03em; font-weight:600; text-transform:uppercase; max-width:1100px">The Galeazze, Venetian Arsenal</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:40px; margin-top:56px; max-width:1100px">
+        <p data-reveal="" style="margin:0; font-size:15px; line-height:1.7">Traditionally dated to 1104, the Arsenal was one of the earliest large-scale industrial enterprises in history: about 45 hectares — some 15% of Venice — enclosed by 3.2 kilometres of ramparts. The Galeazze sheds, begun in 1535 on the Isolotto della Celestia, built the oared warships that proved decisive at Lepanto in 1571.</p>
+        <p data-reveal="" style="margin:0; font-size:15px; line-height:1.7">Today the complex — over 3,000 square metres, its brick walls still standing more than 14 metres tall — has lost its roofs but none of its monumentality. Structurally consolidated between 2002 and 2004, it remains without a function: an architectural palimpsest in dialogue with the lagoon, waiting for a new identity.</p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:28px; margin-top:64px; align-items:start">
+        <figure data-reveal="" style="margin:0">
+          <img src="assets/sopralluogo.jpg" alt="Inside the Galeazze, site survey" style="display:block; width:100%; filter:grayscale(1)">
+          <figcaption style="padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase">[ Site survey, March 2024 ]</figcaption>
+        </figure>
+        <figure data-reveal="" style="margin:0">
+          <img src="assets/calle.jpg" alt="A calle in the Castello district" style="display:block; width:100%; filter:grayscale(1)">
+          <figcaption style="padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase">[ Castello, the Arsenal's district ]</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 05 VENICE IN NUMBERS ===== -->
+  <section data-screen-label="05 Context">
+    <figure style="margin:0; padding:0 28px">
+      <img src="assets/turismo.jpg" alt="Crowd of tourists in St Mark's Square" style="display:block; width:100%; height:min(72vh,640px); object-fit:cover; filter:grayscale(1)">
+      <figcaption style="display:flex; justify-content:space-between; gap:16px; padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase">
+        <span>[ St Mark's Square — the instant consumption of places ]</span>
+        <span>Ph. Martin Parr Studio</span>
+      </figcaption>
+    </figure>
+    <div style="max-width:1400px; margin:0 auto; padding:clamp(80px,14vh,160px) 28px">
+      <div data-reveal="" style="font-size:11px; letter-spacing:0.04em; text-transform:uppercase; margin-bottom:36px">[ 05 — Context ]</div>
+      <h2 data-reveal="" style="margin:0; font-size:clamp(34px,5.4vw,88px); line-height:1.0; letter-spacing:-0.03em; font-weight:600; text-transform:uppercase; max-width:1200px">A city emptied by being filled</h2>
+      <p data-reveal="" style="font-size:15px; line-height:1.7; margin:56px 0 0; max-width:62ch">Mass tourism has made Venice the paradigm of a wider crisis: an experience of places that is ever faster, shallower, more disconnected. Understanding this city demands time, silence and slow observation — precisely what the current model denies.</p>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:48px 40px; margin-top:72px">
+        <div data-reveal="">
+          <div style="font-size:clamp(44px,5vw,72px); font-weight:600; line-height:0.95; letter-spacing:-0.03em">&lt;50,000</div>
+          <div style="font-size:12px; line-height:1.6; margin-top:14px; max-width:30ch">residents left in the historic centre — down from a peak of 174,800 in 1951</div>
+        </div>
+        <div data-reveal="">
+          <div style="font-size:clamp(44px,5vw,72px); font-weight:600; line-height:0.95; letter-spacing:-0.03em">~30M</div>
+          <div style="font-size:12px; line-height:1.6; margin-top:14px; max-width:30ch">visitors per year, roughly two thirds of them day-trippers</div>
+        </div>
+        <div data-reveal="">
+          <div style="font-size:clamp(44px,5vw,72px); font-weight:600; line-height:0.95; letter-spacing:-0.03em">2,000→1,200</div>
+          <div style="font-size:12px; line-height:1.6; margin-top:14px; max-width:30ch">working artisans over the last thirty years, per the thesis research</div>
+        </div>
+        <div data-reveal="">
+          <div style="font-size:clamp(44px,5vw,72px); font-weight:600; line-height:0.95; letter-spacing:-0.03em">60%</div>
+          <div style="font-size:12px; line-height:1.6; margin-top:14px; max-width:30ch">of those who left the historic city did so reluctantly (COSES survey)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 06 PROJECT + DIAGRAM ===== -->
+  <section data-screen-label="06 Project" style="padding:0 28px clamp(80px,14vh,160px)">
+    <div style="max-width:1400px; margin:0 auto">
+      <div data-reveal="" style="font-size:11px; letter-spacing:0.04em; text-transform:uppercase; margin-bottom:36px">[ 06 — Project ]</div>
+      <h2 data-reveal="" style="margin:0; font-size:clamp(38px,6.4vw,104px); line-height:1.0; letter-spacing:-0.03em; font-weight:600; text-transform:uppercase; max-width:1300px">Four devices for slowing down</h2>
+      <p data-reveal="" style="font-size:15px; line-height:1.7; margin:56px 0 0; max-width:62ch">The void is no longer a condition to observe but a matter to build. A system of thresholds and interruptions guides the visitor through a gradual experience, composed to slow movement down. Every fixing is mechanical and reversible: the intervention can disappear without leaving a trace.</p>
+
+      <figure data-reveal="" style="margin:64px 0 0">
+        <img src="assets/pianta.jpg" alt="Top view of the south galeazza with the four devices" style="display:block; width:100%; mix-blend-mode:multiply">
+        <figcaption style="padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase">[ The south galeazza from above — path, platform, mirror, passage ]</figcaption>
+      </figure>
+
+      <!-- quadrant diagram -->
+      <div data-reveal="" style="margin:96px auto 0; max-width:820px">
+        <div style="position:relative; width:100%; aspect-ratio:4/3; font-size:clamp(12px,1.6vw,15px); font-weight:500">
+          <div style="position:absolute; left:50%; top:0; bottom:0; width:1.5px; background:#0A0A0A"></div>
+          <div style="position:absolute; top:50%; left:0; right:0; height:1.5px; background:#0A0A0A"></div>
+          <div style="position:absolute; left:50%; top:-8px; transform:translateX(-50%); background:#F2F1ED; padding:0 10px">Sky</div>
+          <div style="position:absolute; left:50%; bottom:-8px; transform:translateX(-50%); background:#F2F1ED; padding:0 10px">Ground</div>
+          <div style="position:absolute; left:0; top:50%; transform:translateY(-50%); background:#F2F1ED; padding:2px 0">← Enclosure</div>
+          <div style="position:absolute; right:0; top:50%; transform:translateY(-50%); background:#F2F1ED; padding:2px 0">Horizon →</div>
+          <div style="position:absolute; left:63%; top:16%; display:flex; align-items:center; gap:10px"><span style="width:16px; height:16px; border-radius:50%; background:#0A0A0A; flex:none"></span>N°3 Mirror</div>
+          <div style="position:absolute; left:14%; top:36%; display:flex; align-items:center; gap:10px"><span style="width:16px; height:16px; border-radius:50%; background:#0A0A0A; flex:none"></span>N°2 Platform</div>
+          <div style="position:absolute; left:58%; top:66%; display:flex; align-items:center; gap:10px"><span style="width:16px; height:16px; border-radius:50%; background:#0A0A0A; flex:none"></span>N°4 Passage</div>
+          <div style="position:absolute; left:26%; top:80%; display:flex; align-items:center; gap:10px"><span style="width:16px; height:16px; border-radius:50%; background:#0A0A0A; flex:none"></span>N°1 Path</div>
+        </div>
+        <div style="display:flex; justify-content:space-between; gap:16px; margin-top:28px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase">
+          <span>[ The four devices, mapped by orientation ]</span>
+          <span>Galeazza sud</span>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:48px 28px; margin-top:96px">
+        <div data-reveal="">
+          <img src="assets/render-sentiero.jpg" alt="The path towards the arch on the water" style="display:block; width:100%; filter:grayscale(1)">
+          <div style="display:flex; gap:12px; margin-top:16px; font-weight:600; font-size:17px; text-transform:uppercase; letter-spacing:-0.01em"><span>N°1</span><span>Path</span></div>
+          <p style="font-size:13px; line-height:1.65; margin:8px 0 0">A timber walkway, raised a few centimetres off the ground, cuts through the void: each footstep becomes sound — evidence of being here, now.</p>
+        </div>
+        <div data-reveal="">
+          <img src="assets/render-wide.jpg" alt="Overview of the intervention" style="display:block; width:100%; filter:grayscale(1)">
+          <div style="display:flex; gap:12px; margin-top:16px; font-weight:600; font-size:17px; text-transform:uppercase; letter-spacing:-0.01em"><span>N°2</span><span>Platform</span></div>
+          <p style="font-size:13px; line-height:1.65; margin:8px 0 0">A plane of timber boards at the closed end of the shed: a slightly raised viewpoint with no predetermined function, open to free use.</p>
+        </div>
+        <div data-reveal="">
+          <img src="assets/render-specchio.jpg" alt="The Mirror pavilion" style="display:block; width:100%; filter:grayscale(1)">
+          <div style="display:flex; gap:12px; margin-top:16px; font-weight:600; font-size:17px; text-transform:uppercase; letter-spacing:-0.01em"><span>N°3</span><span>Mirror</span></div>
+          <p style="font-size:13px; line-height:1.65; margin:8px 0 0">The heart of the project: an essential pavilion with a zenithal opening. At its centre, a water basin multiplies the reflection of the sky.</p>
+        </div>
+        <div data-reveal="">
+          <img src="assets/render-passaggio.jpg" alt="The Passage corridor" style="display:block; width:100%; filter:grayscale(1)">
+          <div style="display:flex; gap:12px; margin-top:16px; font-weight:600; font-size:17px; text-transform:uppercase; letter-spacing:-0.01em"><span>N°4</span><span>Passage</span></div>
+          <p style="font-size:13px; line-height:1.65; margin:8px 0 0">A larch corridor on the canal side: covered yet open, it frames the light filtering from the end of the tunnel and the movement of the water.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <figure style="margin:0; padding:0 28px">
+    <img src="assets/render-interno.jpg" alt="Inside the Mirror pavilion" style="display:block; width:100%; height:min(85vh,760px); object-fit:cover; filter:grayscale(1)">
+    <figcaption style="display:flex; justify-content:space-between; gap:16px; padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase">
+      <span>[ Inside the Mirror — the water basin under the zenithal opening ]</span>
+      <span>Project visualisation</span>
+    </figcaption>
+  </figure>
+
+  <!-- ===== 07 MATTER ===== -->
+  <section data-screen-label="07 Matter" style="padding:clamp(80px,14vh,160px) 28px">
+    <div style="max-width:1400px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:56px; align-items:start">
+      <div>
+        <div data-reveal="" style="font-size:11px; letter-spacing:0.04em; text-transform:uppercase; margin-bottom:36px">[ 07 — Matter ]</div>
+        <h2 data-reveal="" style="margin:0; font-size:clamp(34px,4.6vw,72px); line-height:1.0; letter-spacing:-0.03em; font-weight:600; text-transform:uppercase">Matter<br>that ages</h2>
+        <p data-reveal="" style="font-size:15px; line-height:1.7; margin:40px 0 0; max-width:52ch">Materials are chosen for their capacity to record time.</p>
+        <div style="margin-top:36px; display:flex; flex-direction:column; gap:26px; max-width:56ch">
+          <div data-reveal="" style="display:flex; gap:18px"><span style="font-weight:600; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; flex:0 0 88px; padding-top:2px">Larch</span><p style="margin:0; font-size:13px; line-height:1.65">Oxidises on contact with the atmosphere: the natural patina becomes a witness to the passing years.</p></div>
+          <div data-reveal="" style="display:flex; gap:18px"><span style="font-weight:600; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; flex:0 0 88px; padding-top:2px">Spruce</span><p style="margin:0; font-size:13px; line-height:1.65">The load-bearing structure: high mechanical performance, economical, dry-assembled with screws and plates.</p></div>
+          <div data-reveal="" style="display:flex; gap:18px"><span style="font-weight:600; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; flex:0 0 88px; padding-top:2px">Gravel</span><p style="margin:0; font-size:13px; line-height:1.65">Recycled from selected demolitions: a continuous, draining surface that improves the acoustic comfort of the space.</p></div>
+          <div data-reveal="" style="display:flex; gap:18px"><span style="font-weight:600; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; flex:0 0 88px; padding-top:2px">Aluminium</span><p style="margin:0; font-size:13px; line-height:1.65">The water basin: light, corrosion-resistant, it amplifies brightness and the reflection of the sky.</p></div>
+        </div>
+      </div>
+      <figure data-reveal="" style="margin:0; position:sticky; top:48px">
+        <img src="assets/larice.jpg" alt="Oxidised larch boards" style="display:block; width:100%; filter:grayscale(1)">
+        <figcaption style="padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase">[ Oxidised larch — materiality as memory ]</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 08 CONCLUSIONS ===== -->
+  <section data-screen-label="08 Conclusions" style="background:#0A0A0A; color:#F2F1ED">
+    <figure style="margin:0">
+      <img src="assets/render-pavilion.jpg" alt="The pavilion within the Galeazze walls" style="display:block; width:100%; height:min(80vh,700px); object-fit:cover; filter:grayscale(1)">
+    </figure>
+    <div style="max-width:1400px; margin:0 auto; padding:clamp(80px,14vh,160px) 28px">
+      <div data-reveal="" style="font-size:11px; letter-spacing:0.04em; text-transform:uppercase; margin-bottom:36px; opacity:0.7">[ 08 — Conclusions ]</div>
+      <h2 data-reveal="" style="margin:0; font-size:clamp(38px,6.4vw,104px); line-height:1.0; letter-spacing:-0.03em; font-weight:600; text-transform:uppercase; max-width:1300px">An interval more than an architecture</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:40px; margin-top:64px; max-width:1100px">
+        <p data-reveal="" style="margin:0; font-size:15px; line-height:1.7">Voidspace reverses the original function of the place: from frantic production to decompression, from continuous labour to suspension and waiting. Not a finished object but an open organism, changing with whoever crosses it.</p>
+        <p data-reveal="" style="margin:0; font-size:15px; line-height:1.7">In a world where every space must have an immediate function and a quantifiable return, designing places that exist simply to be crossed proposes an alternative to the logic of consumption and performance — a void that takes on meaning only in relation to those who inhabit it.</p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:28px; margin-top:80px; align-items:start">
+        <figure data-reveal="" style="margin:0">
+          <img src="assets/modello.jpg" alt="Physical model, south elevation" style="display:block; width:100%">
+          <figcaption style="padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase; opacity:0.8">[ Study model — south elevation ]</figcaption>
+        </figure>
+        <figure data-reveal="" style="margin:0">
+          <img src="assets/modello-iso.jpg" alt="Physical model, view from above" style="display:block; width:100%">
+          <figcaption style="padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase; opacity:0.8">[ The south galeazza and the four devices ]</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COLOPHON ===== -->
+  <section data-screen-label="Colophon" style="padding:28px 28px 40px">
+    <figure style="margin:0 0 64px">
+      <img src="assets/laguna.jpg" alt="The northern lagoon, horizon" style="display:block; width:100%; height:min(46vh,400px); object-fit:cover; filter:grayscale(1)">
+      <figcaption style="padding-top:10px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase">[ The northern lagoon, January 2024 ]</figcaption>
+    </figure>
+    <h2 data-reveal="" style="margin:0 0 72px; font-size:clamp(40px,7vw,112px); line-height:0.96; letter-spacing:-0.035em; font-weight:600; text-transform:uppercase">Slow<br>down<br>here</h2>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:32px; font-size:12px; line-height:1.7; max-width:1400px">
+      <div data-reveal="">
+        <div style="font-weight:600; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:10px">Thesis</div>
+        Voidspace — Degree project<br>Università Iuav di Venezia<br>Product, Visual Communication and Interior Design<br>A.Y. 2023/2024
+      </div>
+      <div data-reveal="">
+        <div style="font-weight:600; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:10px">Author</div>
+        Alessandro Faccin<br>Texts, survey photographs,<br>visualisations and model
+      </div>
+      <div data-reveal="">
+        <div style="font-weight:600; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:10px">References</div>
+        Byung-Chul Han, <em>The Burnout Society</em><br>Arata Isozaki, <em>Ma: Space-Time in Japan</em><br>Kenya Hara, <em>White</em><br>Jun'ichirō Tanizaki, <em>In Praise of Shadows</em>
+      </div>
+    </div>
+    <div style="display:flex; justify-content:space-between; gap:16px; margin-top:72px; font-size:11px; letter-spacing:0.04em; text-transform:uppercase">
+      <span>Voidspace '24</span>
+      <span>Venice, North Arsenal</span>
+      <span>All rights reserved</span>
+    </div>
+  </section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;motion&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      progressRef: (el) => { this._progressEl = el; },
+    };
+  }
+
+  componentDidMount() {
+    this.setupReveal();
+    this._onScroll = () => {
+      const el = this._progressEl;
+      if (!el) return;
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - window.innerHeight;
+      const p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      el.style.width = (p * 100).toFixed(2) + '%';
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+    this._onScroll();
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this._onScroll);
+    if (this._io) this._io.disconnect();
+  }
+
+  setupReveal() {
+    const motion = this.props.motion ?? true;
+    if (!motion || !('IntersectionObserver' in window)) return;
+    const els = document.querySelectorAll('[data-reveal]');
+    this._io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.style.animation = 'vs-fadein 0.8s cubic-bezier(0.22,1,0.36,1) both';
+          this._io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    els.forEach((el) => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight) return;
+      el.style.opacity = '0';
+      this._io.observe(el);
+    });
+  }
+}
+</script>
+</body>
+</html>
